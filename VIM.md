@@ -34,3 +34,5 @@ After install vim-plug your .vim directory will looks like
 
 [NERDTree](https://github.com/preservim/nerdtree)
 [常用配置](https://segmentfault.com/a/1190000015143474)
+
+[VIM教程](https://danielmiessler.com/study/vim/)
