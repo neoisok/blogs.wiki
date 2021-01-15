@@ -1,0 +1,1 @@
+[iterm配置](https://xiaozhou.net/learn-the-command-line-iterm-and-zsh-2017-06-23.html)
