@@ -18,4 +18,6 @@ Launch Vim and type this command:
 
 `:NERDTree`
 A file tree will open along the left side of your Vim window.
+## Using a Vim package manager(any Vim version)
 
+[vim-plugins](https://github.com/junegunn/vim-plug)
