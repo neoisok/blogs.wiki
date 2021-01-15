@@ -25,3 +25,10 @@ A file tree will open along the left side of your Vim window.
 
 After install vim-plug your .vim directory will looks like
 ![vim directory](https://github.com/fulj/blogs/blob/master/images/vim/vim-plug_diresctory.jpg)
+
+## Some useful plugins
+文本对齐工具
+[vim-easy-align](https://github.com/junegunn/vim-easy-align)
+[YCM-Generator](https://github.com/rdnetto/YCM-Generator)
+[NERDTree](https://github.com/preservim/nerdtree)
+[常用配置](https://segmentfault.com/a/1190000015143474)
