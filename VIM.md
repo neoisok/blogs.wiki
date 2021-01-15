@@ -29,6 +29,9 @@ After install vim-plug your .vim directory will looks like
 ## Some useful plugins
 文本对齐工具
 [vim-easy-align](https://github.com/junegunn/vim-easy-align)
+
 [YCM-Generator](https://github.com/rdnetto/YCM-Generator)
+
 [NERDTree](https://github.com/preservim/nerdtree)
+
 [常用配置](https://segmentfault.com/a/1190000015143474)
