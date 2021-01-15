@@ -33,5 +33,4 @@ After install vim-plug your .vim directory will looks like
 [YCM-Generator](https://github.com/rdnetto/YCM-Generator)
 
 [NERDTree](https://github.com/preservim/nerdtree)
-
 [常用配置](https://segmentfault.com/a/1190000015143474)
