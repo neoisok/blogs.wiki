@@ -21,3 +21,7 @@ A file tree will open along the left side of your Vim window.
 ## Using a Vim package manager(any Vim version)
 
 [vim-plugins](https://github.com/junegunn/vim-plug)
+
+
+After install vim-plug your .vim directory will looks like
+![vim directory](https://github.com/fulj/blogs/blob/master/images/vim_directory.png)
