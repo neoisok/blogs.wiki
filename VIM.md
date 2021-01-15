@@ -24,4 +24,4 @@ A file tree will open along the left side of your Vim window.
 
 
 After install vim-plug your .vim directory will looks like
-![vim directory](https://github.com/fulj/blogs/blob/master/images/vim_directory.png)
+![vim directory](https://github.com/fulj/blogs/blob/master/images/vim/vim-plug_diresctory.jpg)
