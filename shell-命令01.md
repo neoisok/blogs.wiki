@@ -19,6 +19,7 @@ man man 通过分页程序（less）自动发送输出结果
 9. 内核
 10. 新增内容
 ## AWK
+**内置变量**  
 *  FS(Field Separator)：输入字段分隔符， 默认为空白字符
 *  OFS(Out of Field Separator)：输出字段分隔符， 默认为空白字符
 *  RS(Record Separator)：输入记录分隔符(输入换行符)， 指定输入时的换行符
@@ -32,9 +33,13 @@ man man 通过分页程序（less）自动发送输出结果
 awk [选项参数] 'script' var=value file(s)  
 awk [options] [program] [file-list]  
 或  
-awk [选项参数] -f scriptfile var=value file(s)
+awk [选项参数] -f scriptfile var=value file(s)  
 awk [options] -f program-file [file-list]
 
 单引号引起来的是awk的脚本语言，为了阻止shell将awk命令解释成shell命令，要将script用单引号引起来  
 如果script较长或者教复杂可以放在文件中可以减少错误和重复输入。
+[菜鸟教程](https://www.runoob.com/linux/linux-comm-awk.html)
+#### Q&A
+awk大括号里面和外面有什么区别？  
+花括号外面是执行条件或者赋值等操作，花括号里面是执行语句
 
