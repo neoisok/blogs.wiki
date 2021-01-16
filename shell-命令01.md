@@ -30,8 +30,11 @@ man man 通过分页程序（less）自动发送输出结果
 *  ARGV：数组，保存的是命令行所给定的各参数
 ### 语法
 awk [选项参数] 'script' var=value file(s)  
+awk [options] [program] [file-list]  
 或  
 awk [选项参数] -f scriptfile var=value file(s)
+awk [options] -f program-file [file-list]
 
 单引号引起来的是awk的脚本语言，为了阻止shell将awk命令解释成shell命令，要将script用单引号引起来  
-是是是
+如果script较长或者教复杂可以放在文件中可以减少错误和重复输入。
+
