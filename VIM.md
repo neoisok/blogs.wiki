@@ -36,3 +36,14 @@ After install vim-plug your .vim directory will looks like
 [常用配置](https://segmentfault.com/a/1190000015143474)
 
 [VIM教程](https://danielmiessler.com/study/vim/)
+## vim-plug 安装YouCompleteMe
+### 安装依赖
+* Python3或Python2
+* Clang
+### clone
+vim-plug管理器中中加入Plug 'valloric/youcompleteme'，输入命令:PlugInstall。  
+~重启VIm，然后输入指令，重启YCM服务器：:YcmRestartServer~
+### 用YCM自带的一键脚本编译安装相关依赖
+进入刚刚克隆的源码目录，执行install.py执行最简单的安装  
+`cd .vim/plugged/youcompleteme  
+./install.py--clang-completer`
