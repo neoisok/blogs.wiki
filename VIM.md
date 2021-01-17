@@ -36,7 +36,7 @@ After install vim-plug your .vim directory will looks like
 [常用配置](https://segmentfault.com/a/1190000015143474)
 
 [VIM教程](https://danielmiessler.com/study/vim/)
-## vim-plug 安装YouCompleteMe
+## vim-plug 安装YouCompleteMe(这玩意目前还hold不住，以后有机会再尝试)
 ### 安装依赖
 * Python3或Python2
 * Clang
