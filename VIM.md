@@ -45,6 +45,7 @@ vim-plug管理器中中加入Plug 'valloric/youcompleteme'，输入命令:PlugIn
 重启VIm，然后输入指令，重启YCM服务器：:YcmRestartServer~
 ### 用YCM自带的一键脚本编译安装相关依赖
 进入刚刚克隆的源码目录，执行install.py执行最简单的安装  
-`cd .vim/plugged/youcompleteme  
-
-./install.py--clang-completer`
+`
+cd .vim/plugged/youcompleteme  
+./install.py--clang-completer
+`
