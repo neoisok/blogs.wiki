@@ -6,3 +6,4 @@
 * SJLJ （setjmp / longjmp）： – 可用于32位和64位 – 不是“零成本”：即使不抛出exception，也会造成较小的性能损失（在exception大的代码中约为15％） – 允许exception遍历例如窗口callback
 * DWARF （DW2，dwarf-2） – 只有32位可用 – 没有永久的运行时间开销 – 需要整个调用堆栈被启用，这意味着exception不能被抛出，例如Windows系统DLL。
 * SEH （零开销exception） – 将可用于64位GCC 4.8。
+配置好环境变量之后用gcc,g++,gdb等命令试试是否安装成功。
