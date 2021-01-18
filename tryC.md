@@ -1,0 +1,8 @@
+## windows配置c开发环境
+安装mingw64提供编译器，调试器，连接器 gcc g++ gdb 等工具
+在线安装可能因为网络原因安装失败，在此下载离线包解压配置环境变量即可
+下载地址：https://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/
+
+* SJLJ （setjmp / longjmp）： – 可用于32位和64位 – 不是“零成本”：即使不抛出exception，也会造成较小的性能损失（在exception大的代码中约为15％） – 允许exception遍历例如窗口callback
+* DWARF （DW2，dwarf-2） – 只有32位可用 – 没有永久的运行时间开销 – 需要整个调用堆栈被启用，这意味着exception不能被抛出，例如Windows系统DLL。
+* SEH （零开销exception） – 将可用于64位GCC 4.8。
