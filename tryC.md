@@ -7,3 +7,5 @@
 * DWARF （DW2，dwarf-2） – 只有32位可用 – 没有永久的运行时间开销 – 需要整个调用堆栈被启用，这意味着exception不能被抛出，例如Windows系统DLL。
 * SEH （零开销exception） – 将可用于64位GCC 4.8。
 配置好环境变量之后用gcc,g++,gdb等命令试试是否安装成功。
+这边有个坑tasks.json中的file路径需要用双引号引起来不然会将整个路径包括目录当做目录
+![filename_escape](https://github.com/fulj/blogs/blob/master/images/C/filename_escape.png)
