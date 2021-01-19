@@ -9,3 +9,7 @@
 配置好环境变量之后用gcc,g++,gdb等命令试试是否安装成功。
 这边有个坑tasks.json中的file路径需要用双引号引起来不然会将整个路径包括目录当做目录
 ![filename_escape](https://github.com/fulj/blogs/blob/master/images/C/filename_escape.png)
+## Mac系统配置C环境
+对应windows下的gcc g++ gdb Mac下的是clang clang++ lldb 这些都是mac自带的不用安装。  
+但是自带的lldb在vscode中用起来有问题，安装lldb的插件，用安装的第三方插件是可以的。
+![lldb](https://github.com/fulj/blogs/blob/master/images/C/mac_LLDB_choice.jpg)
